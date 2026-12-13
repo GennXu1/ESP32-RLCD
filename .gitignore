@@ -1,0 +1,34 @@
+# ESP-IDF
+build/
+sdkconfig
+sdkconfig.old
+dependencies.lock
+
+# IDE
+.vscode/
+.idea/
+*.launch
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Compiled
+*.o
+*.obj
+*.elf
+*.bin
+*.hex
+*.map
+*.eep
+*.lss
+*.lst
+
+# ESP-IDF specific
+project_description.json
+flasher_args.json
+flash_args
+partition_table/
+bootloader/
+esp-idf/
+managed_components/

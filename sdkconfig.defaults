@@ -1,0 +1,21 @@
+# ESP32 RLCD Project - Default SDK Configuration
+# This file sets default ESP-IDF configuration options
+
+# Target ESP32
+CONFIG_IDF_TARGET="esp32"
+
+# SPI Master driver
+CONFIG_SPI_MASTER_DRIVER=y
+
+# FreeRTOS tick rate (Hz)
+CONFIG_FREERTOS_HZ=1000
+
+# Main task stack size
+CONFIG_ESP_MAIN_TASK_STACK_SIZE=8192
+
+# Log level
+CONFIG_LOG_DEFAULT_LEVEL_INFO=y
+
+# Component defaults
+CONFIG_COMPILER_OPTIMIZATION_LEVEL_DEBUG=y
+CONFIG_COMPILER_OPTIMIZATION_ASSERTIONS_ENABLE=y
